@@ -1,7 +1,26 @@
 {
- "generated": "2026-12-03 21:18 UTC",
- "count": 502,
+ "generated": "2026-12-04 10:54 UTC",
+ "count": 503,
  "notices": [
+  {
+   "id": "gz_portal:11137991",
+   "title": "广州市规划和自然资源局关于推荐广州市工程系列国土空间规划专业技术人才职称评审专家库专家的通知",
+   "url": "https://www.gz.gov.cn/xw/tzgg/content/post_11137991.html",
+   "department": "广州市规划和自然资源局",
+   "source_id": "gz_portal",
+   "source_name": "广州市政府门户·通知公告",
+   "level": "市",
+   "published": "2026-12-04",
+   "deadline": null,
+   "deadline_confidence": "unknown",
+   "is_opportunity": false,
+   "relevant": false,
+   "keywords": [],
+   "tags": [
+    "verify"
+   ],
+   "status": "unknown"
+  },
   {
    "id": "gz_portal:11114484",
    "title": "广州市规划和自然资源局关于公开征集广州市工程系列地质勘查工程和自然资源工程海洋专业技术人才职称评审委员会评委专家的通知",
