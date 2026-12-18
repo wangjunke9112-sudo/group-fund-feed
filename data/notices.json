@@ -1,7 +1,51 @@
 {
- "generated": "2026-12-17 02:00 UTC",
- "count": 504,
+ "generated": "2026-12-18 01:11 UTC",
+ "count": 506,
  "notices": [
+  {
+   "id": "nsfc_zn:147745",
+   "title": "2027年度国家自然科学基金委员会与英国国家科研与创新署 合作研究项目指南",
+   "url": "https://www.nsfc.gov.cn/p1/3381/2824/147745.html",
+   "department": "国家自然科学基金委",
+   "source_id": "nsfc_zn",
+   "source_name": "NSFC·项目指南",
+   "level": "国家",
+   "published": "2026-12-17",
+   "deadline": "2027-04-29",
+   "deadline_confidence": "explicit",
+   "is_opportunity": true,
+   "relevant": true,
+   "keywords": [
+    "交叉",
+    "能源"
+   ],
+   "tags": [
+    "vip"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "nsfc_tzgg:147745",
+   "title": "2027年度国家自然科学基金委员会与英国国家科研与创新署 合作研究项目指南",
+   "url": "https://www.nsfc.gov.cn/p1/3381/2824/147745.html",
+   "department": "国家自然科学基金委",
+   "source_id": "nsfc_tzgg",
+   "source_name": "NSFC·通知公告",
+   "level": "国家",
+   "published": "2026-12-17",
+   "deadline": "2027-04-29",
+   "deadline_confidence": "explicit",
+   "is_opportunity": true,
+   "relevant": true,
+   "keywords": [
+    "交叉",
+    "能源"
+   ],
+   "tags": [
+    "vip"
+   ],
+   "status": "open"
+  },
   {
    "id": "nsfc_zn:147575",
    "title": "2027年度国家自然科学基金委员会与波兰国家科学中心合作研究项目指南",
