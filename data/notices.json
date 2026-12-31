@@ -1,7 +1,177 @@
 {
- "generated": "2026-12-30 02:22 UTC",
- "count": 506,
+ "generated": "2026-12-31 02:06 UTC",
+ "count": 514,
  "notices": [
+  {
+   "id": "nsfc_zn:148592",
+   "title": "2027年度国家自然科学基金委员会与香港研究资助局 联合科研资助基金合作研究重点项目指南",
+   "url": "https://www.nsfc.gov.cn/p1/3381/2824/148592.html",
+   "department": "国家自然科学基金委",
+   "source_id": "nsfc_zn",
+   "source_name": "NSFC·项目指南",
+   "level": "国家",
+   "published": "2026-12-30",
+   "deadline": "2027-03-31",
+   "deadline_confidence": "explicit",
+   "is_opportunity": true,
+   "relevant": true,
+   "keywords": [
+    "交叉",
+    "材料"
+   ],
+   "tags": [
+    "vip"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "nsfc_zn:148591",
+   "title": "2027年度国家自然科学基金委员会与香港研究资助局 联合科研资助基金合作研究项目指南",
+   "url": "https://www.nsfc.gov.cn/p1/3381/2824/148591.html",
+   "department": "国家自然科学基金委",
+   "source_id": "nsfc_zn",
+   "source_name": "NSFC·项目指南",
+   "level": "国家",
+   "published": "2026-12-30",
+   "deadline": "2027-01-29",
+   "deadline_confidence": "explicit",
+   "is_opportunity": true,
+   "relevant": true,
+   "keywords": [
+    "材料"
+   ],
+   "tags": [
+    "vip"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "nsfc_zn:148530",
+   "title": "2027年度国家自然科学基金委员会与香港研究资助局 联合科研资助基金合作研究青年项目指南",
+   "url": "https://www.nsfc.gov.cn/p1/3381/2824/148530.html",
+   "department": "国家自然科学基金委",
+   "source_id": "nsfc_zn",
+   "source_name": "NSFC·项目指南",
+   "level": "国家",
+   "published": "2026-12-30",
+   "deadline": "2027-03-31",
+   "deadline_confidence": "explicit",
+   "is_opportunity": true,
+   "relevant": true,
+   "keywords": [
+    "材料"
+   ],
+   "tags": [
+    "vip"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "nsfc_zn:148529",
+   "title": "2027年度国家自然科学基金委员会与澳门科学技术发展基金 联合科研资助基金合作研究项目指南",
+   "url": "https://www.nsfc.gov.cn/p1/3381/2824/148529.html",
+   "department": "国家自然科学基金委",
+   "source_id": "nsfc_zn",
+   "source_name": "NSFC·项目指南",
+   "level": "国家",
+   "published": "2026-12-30",
+   "deadline": "2027-02-26",
+   "deadline_confidence": "explicit",
+   "is_opportunity": true,
+   "relevant": true,
+   "keywords": [
+    "材料"
+   ],
+   "tags": [
+    "vip"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "nsfc_tzgg:148592",
+   "title": "2027年度国家自然科学基金委员会与香港研究资助局 联合科研资助基金合作研究重点项目指南",
+   "url": "https://www.nsfc.gov.cn/p1/3381/2824/148592.html",
+   "department": "国家自然科学基金委",
+   "source_id": "nsfc_tzgg",
+   "source_name": "NSFC·通知公告",
+   "level": "国家",
+   "published": "2026-12-30",
+   "deadline": "2027-03-31",
+   "deadline_confidence": "explicit",
+   "is_opportunity": true,
+   "relevant": true,
+   "keywords": [
+    "交叉",
+    "材料"
+   ],
+   "tags": [
+    "vip"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "nsfc_tzgg:148591",
+   "title": "2027年度国家自然科学基金委员会与香港研究资助局 联合科研资助基金合作研究项目指南",
+   "url": "https://www.nsfc.gov.cn/p1/3381/2824/148591.html",
+   "department": "国家自然科学基金委",
+   "source_id": "nsfc_tzgg",
+   "source_name": "NSFC·通知公告",
+   "level": "国家",
+   "published": "2026-12-30",
+   "deadline": "2027-01-29",
+   "deadline_confidence": "explicit",
+   "is_opportunity": true,
+   "relevant": true,
+   "keywords": [
+    "材料"
+   ],
+   "tags": [
+    "vip"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "nsfc_tzgg:148530",
+   "title": "2027年度国家自然科学基金委员会与香港研究资助局 联合科研资助基金合作研究青年项目指南",
+   "url": "https://www.nsfc.gov.cn/p1/3381/2824/148530.html",
+   "department": "国家自然科学基金委",
+   "source_id": "nsfc_tzgg",
+   "source_name": "NSFC·通知公告",
+   "level": "国家",
+   "published": "2026-12-30",
+   "deadline": "2027-03-31",
+   "deadline_confidence": "explicit",
+   "is_opportunity": true,
+   "relevant": true,
+   "keywords": [
+    "材料"
+   ],
+   "tags": [
+    "vip"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "nsfc_tzgg:148529",
+   "title": "2027年度国家自然科学基金委员会与澳门科学技术发展基金 联合科研资助基金合作研究项目指南",
+   "url": "https://www.nsfc.gov.cn/p1/3381/2824/148529.html",
+   "department": "国家自然科学基金委",
+   "source_id": "nsfc_tzgg",
+   "source_name": "NSFC·通知公告",
+   "level": "国家",
+   "published": "2026-12-30",
+   "deadline": "2027-02-26",
+   "deadline_confidence": "explicit",
+   "is_opportunity": true,
+   "relevant": true,
+   "keywords": [
+    "材料"
+   ],
+   "tags": [
+    "vip"
+   ],
+   "status": "open"
+  },
   {
    "id": "nsfc_zn:147745",
    "title": "2027年度国家自然科学基金委员会与英国国家科研与创新署 合作研究项目指南",
