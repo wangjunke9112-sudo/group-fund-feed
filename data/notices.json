@@ -1,7 +1,26 @@
 {
- "generated": "2026-12-31 02:06 UTC",
- "count": 514,
+ "generated": "2027-01-01 02:21 UTC",
+ "count": 515,
  "notices": [
+  {
+   "id": "gz_portal:11181206",
+   "title": "广州市卫生健康委员会 广州市工业和信息化局关于征集“广州创新药械真实世界研究‘揭榜挂帅’项目”（第二期）发榜需求的通知",
+   "url": "https://www.gz.gov.cn/xw/tzgg/content/post_11181206.html",
+   "department": "广州市卫生健康委员会",
+   "source_id": "gz_portal",
+   "source_name": "广州市政府门户·通知公告",
+   "level": "市",
+   "published": "2026-12-31",
+   "deadline": null,
+   "deadline_confidence": "unknown",
+   "is_opportunity": true,
+   "relevant": false,
+   "keywords": [],
+   "tags": [
+    "vip"
+   ],
+   "status": "unknown"
+  },
   {
    "id": "nsfc_zn:148592",
    "title": "2027年度国家自然科学基金委员会与香港研究资助局 联合科研资助基金合作研究重点项目指南",
